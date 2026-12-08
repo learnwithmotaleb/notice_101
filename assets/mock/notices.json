@@ -1,0 +1,139 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "days_ago": 0,
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "days_ago": 1,
+      "is_read": true
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "days_ago": 1,
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "days_ago": 2,
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "days_ago": 2,
+      "is_read": true
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Admit card ready",
+      "title_bn": "প্রবেশপত্র প্রস্তুত",
+      "body_en": "Your admit card for the half-yearly exam is ready. Download it from the attachment and keep a printed copy with you on exam day.",
+      "body_bn": "অর্ধবার্ষিক পরীক্ষার প্রবেশপত্র প্রস্তুত। সংযুক্ত ফাইল থেকে ডাউনলোড করুন এবং পরীক্ষার দিন একটি প্রিন্ট কপি সঙ্গে রাখুন।",
+      "published_at": "08:30:00",
+      "days_ago": 0,
+      "is_read": false,
+      "link": "https://example.com/admit-card"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New Physics batch starts",
+      "title_bn": "নতুন পদার্থবিজ্ঞান ব্যাচ শুরু",
+      "body_en": "The new Physics batch starts on Sunday at 7 PM. Join from the Live Classes tab five minutes before it begins.",
+      "body_bn": "নতুন পদার্থবিজ্ঞান ব্যাচ রবিবার সন্ধ্যা ৭টায় শুরু হবে। শুরু হওয়ার পাঁচ মিনিট আগে লাইভ ক্লাস ট্যাব থেকে যোগ দিন।",
+      "published_at": "07:15:00",
+      "days_ago": 0,
+      "is_read": false
+    },
+    {
+      "id": "n_008",
+      "category": "exams",
+      "title_en": "Model Test 1 results published",
+      "title_bn": "মডেল টেস্ট ১-এর ফলাফল প্রকাশিত",
+      "body_en": "Model Test 1 results are out. Open the attachment to see your score, merit position and the answer sheet.",
+      "body_bn": "মডেল টেস্ট ১-এর ফলাফল প্রকাশিত হয়েছে। আপনার নম্বর, মেধাক্রম ও উত্তরপত্র দেখতে সংযুক্ত ফাইলটি খুলুন।",
+      "published_at": "20:10:00",
+      "days_ago": 3,
+      "is_read": false,
+      "link": "https://example.com/results"
+    },
+    {
+      "id": "n_009",
+      "category": "general",
+      "title_en": "Library hours extended",
+      "title_bn": "লাইব্রেরির সময় বাড়ানো হয়েছে",
+      "body_en": "The online library now stays open until 11 PM every day, including weekends.",
+      "body_bn": "অনলাইন লাইব্রেরি এখন সাপ্তাহিক ছুটির দিনসহ প্রতিদিন রাত ১১টা পর্যন্ত খোলা থাকবে।",
+      "published_at": "10:00:00",
+      "days_ago": 4,
+      "is_read": true
+    },
+    {
+      "id": "n_010",
+      "category": "classes",
+      "title_en": "Class routine for next week",
+      "title_bn": "আগামী সপ্তাহের ক্লাস রুটিন",
+      "body_en": "Next week's class routine is ready. Open the attachment to see the full schedule.",
+      "body_bn": "আগামী সপ্তাহের ক্লাস রুটিন প্রস্তুত। পুরো সময়সূচি দেখতে সংযুক্ত ফাইলটি খুলুন।",
+      "published_at": "18:45:00",
+      "days_ago": 4,
+      "is_read": false,
+      "link": "https://example.com/routine.pdf"
+    },
+    {
+      "id": "n_011",
+      "category": "exams",
+      "title_en": "Final exam syllabus updated",
+      "title_bn": "ফাইনাল পরীক্ষার সিলেবাস হালনাগাদ",
+      "body_en": "Chapter 7 has been added to the Chemistry syllabus for the final exam.",
+      "body_bn": "ফাইনাল পরীক্ষার রসায়ন সিলেবাসে অধ্যায় ৭ যোগ করা হয়েছে।",
+      "published_at": "12:30:00",
+      "days_ago": 5,
+      "is_read": true
+    },
+    {
+      "id": "n_012",
+      "category": "general",
+      "title_en": "Scheduled maintenance",
+      "title_bn": "নির্ধারিত রক্ষণাবেক্ষণ",
+      "body_en": "The app will be unavailable on Friday from 2 AM to 3 AM while we carry out maintenance.",
+      "body_bn": "রক্ষণাবেক্ষণের জন্য শুক্রবার রাত ২টা থেকে ৩টা পর্যন্ত অ্যাপ বন্ধ থাকবে।",
+      "published_at": "15:00:00",
+      "days_ago": 6,
+      "is_read": false
+    }
+  ]
+}

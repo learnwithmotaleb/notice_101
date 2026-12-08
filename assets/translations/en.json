@@ -1,0 +1,70 @@
+{
+  "app": {
+    "title": "Notice 101"
+  },
+  "notices": {
+    "title": "Notices",
+    "unreadSummary": "{} unread",
+    "allReadSummary": "Everything is read",
+    "markAllRead": "Mark all read",
+    "new": "New",
+    "today": "Today, {}",
+    "yesterday": "Yesterday, {}",
+    "attachment": "Open attachment",
+    "unreadNotice": "Unread notice",
+    "readNotice": "Read notice",
+    "tapToExpand": "Double tap to open",
+    "tapToCollapse": "Double tap to close"
+  },
+  "filters": {
+    "label": "Filter notices",
+    "all": "All",
+    "unread": "Unread",
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "category": {
+    "exams": "Exam",
+    "classes": "Class",
+    "general": "General"
+  },
+  "empty": {
+    "noneTitle": "No notices yet",
+    "noneMessage": "New notices from your teachers will show up here.",
+    "caughtUpTitle": "You're all caught up",
+    "caughtUpMessage": "There are no unread notices right now.",
+    "categoryTitle": "Nothing here yet",
+    "categoryMessage": "There are no notices in this category.",
+    "refresh": "Refresh"
+  },
+  "error": {
+    "offlineTitle": "You're offline",
+    "offlineMessage": "Check your internet connection, then tap Retry.",
+    "genericTitle": "Couldn't load notices",
+    "genericMessage": "Something went wrong on our side. Please try again.",
+    "retry": "Retry"
+  },
+  "snackbar": {
+    "markReadFailed": "Couldn't mark it as read, so it's unread again.",
+    "markAllFailed": "Couldn't mark all as read. Your notices are back as they were.",
+    "refreshFailed": "Couldn't refresh. You're seeing the last loaded notices.",
+    "retry": "Retry"
+  },
+  "settings": {
+    "switchLanguage": "Switch to Bangla",
+    "languageShort": "বাং",
+    "darkMode": "Dark mode",
+    "lightMode": "Light mode"
+  },
+  "debug": {
+    "open": "Debug switches",
+    "title": "Debug switches",
+    "subtitle": "Each switch makes the next call fail once, then turns itself off.",
+    "failNextLoad": "Fail the next load",
+    "failNextLoadHint": "Then tap Reload to see the error state.",
+    "failNextSave": "Fail the next save",
+    "failNextSaveHint": "Then open an unread notice to see the rollback.",
+    "reload": "Reload from scratch"
+  }
+}

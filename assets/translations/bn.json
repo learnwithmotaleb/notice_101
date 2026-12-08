@@ -1,0 +1,70 @@
+{
+  "app": {
+    "title": "নোটিশ ১০১"
+  },
+  "notices": {
+    "title": "নোটিশ",
+    "unreadSummary": "{}টি অপঠিত",
+    "allReadSummary": "সব নোটিশ পড়া হয়েছে",
+    "markAllRead": "সব পঠিত করুন",
+    "new": "নতুন",
+    "today": "আজ, {}",
+    "yesterday": "গতকাল, {}",
+    "attachment": "সংযুক্তি খুলুন",
+    "unreadNotice": "অপঠিত নোটিশ",
+    "readNotice": "পঠিত নোটিশ",
+    "tapToExpand": "খুলতে ডাবল ট্যাপ করুন",
+    "tapToCollapse": "বন্ধ করতে ডাবল ট্যাপ করুন"
+  },
+  "filters": {
+    "label": "নোটিশ ফিল্টার",
+    "all": "সব",
+    "unread": "অপঠিত",
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "category": {
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "empty": {
+    "noneTitle": "এখনো কোনো নোটিশ নেই",
+    "noneMessage": "শিক্ষকদের নতুন নোটিশ এখানে দেখা যাবে।",
+    "caughtUpTitle": "সব নোটিশ পড়া শেষ",
+    "caughtUpMessage": "এই মুহূর্তে কোনো অপঠিত নোটিশ নেই।",
+    "categoryTitle": "এখানে এখনো কিছু নেই",
+    "categoryMessage": "এই বিভাগে কোনো নোটিশ নেই।",
+    "refresh": "রিফ্রেশ"
+  },
+  "error": {
+    "offlineTitle": "আপনি অফলাইনে আছেন",
+    "offlineMessage": "ইন্টারনেট সংযোগ দেখে নিয়ে আবার চেষ্টা করুন।",
+    "genericTitle": "নোটিশ লোড করা যায়নি",
+    "genericMessage": "আমাদের দিকে একটি সমস্যা হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।",
+    "retry": "আবার চেষ্টা করুন"
+  },
+  "snackbar": {
+    "markReadFailed": "পঠিত হিসেবে সেভ করা যায়নি, তাই নোটিশটি আবার অপঠিত।",
+    "markAllFailed": "সব পঠিত করা যায়নি। নোটিশগুলো আগের মতো আছে।",
+    "refreshFailed": "রিফ্রেশ করা যায়নি। সর্বশেষ লোড হওয়া নোটিশ দেখানো হচ্ছে।",
+    "retry": "আবার চেষ্টা"
+  },
+  "settings": {
+    "switchLanguage": "Switch to English",
+    "languageShort": "EN",
+    "darkMode": "ডার্ক মোড",
+    "lightMode": "লাইট মোড"
+  },
+  "debug": {
+    "open": "ডিবাগ সুইচ",
+    "title": "ডিবাগ সুইচ",
+    "subtitle": "প্রতিটি সুইচ পরের কলটি একবার ব্যর্থ করে, তারপর নিজে বন্ধ হয়ে যায়।",
+    "failNextLoad": "পরের লোড ব্যর্থ করুন",
+    "failNextLoadHint": "তারপর এরর স্টেট দেখতে রিলোড চাপুন।",
+    "failNextSave": "পরের সেভ ব্যর্থ করুন",
+    "failNextSaveHint": "তারপর রোলব্যাক দেখতে একটি অপঠিত নোটিশ খুলুন।",
+    "reload": "শুরু থেকে রিলোড"
+  }
+}

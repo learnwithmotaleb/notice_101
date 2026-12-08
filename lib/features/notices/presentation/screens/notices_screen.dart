@@ -37,10 +37,15 @@ class NoticesScreen extends ConsumerWidget {
       _showFailureSnackBar(context, event, () => controller.retry(event));
     });
 
+    // Order matters. In Riverpod 3, AsyncLoading and AsyncError keep the
+    // previous data, so loading and error are checked before the data.
+    // Pull to refresh never enters AsyncLoading (the controller keeps the
+    // list on screen), so only the first load and a full reload show the
+    // skeleton.
     final Widget body;
-    if (board.value case final state?) {
-      body = _NoticeBoard(state: state, controller: controller);
-    } else if (board.hasError && !board.isLoading) {
+    if (board.isLoading) {
+      body = const NoticeSkeletonList(key: Key('notice-skeleton'));
+    } else if (board.hasError) {
       final offline = switch (board.error) {
         NoticeLoadException(:final offline) => offline,
         _ => false,
@@ -57,7 +62,11 @@ class NoticesScreen extends ConsumerWidget {
         onAction: controller.reload,
       );
     } else {
-      body = const NoticeSkeletonList();
+      body = _NoticeBoard(
+        key: const Key('notice-board'),
+        state: board.requireValue,
+        controller: controller,
+      );
     }
 
     return Scaffold(
@@ -76,6 +85,8 @@ class NoticesScreen extends ConsumerWidget {
           SizedBox(width: context.spacing.xs),
         ],
       ),
+      // Each body has its own key, so the switcher can cross-fade between
+      // skeleton, list and error without mixing them up.
       body: AnimatedSwitcher(
         duration: const Duration(milliseconds: 250),
         child: body,
@@ -109,7 +120,11 @@ class NoticesScreen extends ConsumerWidget {
 }
 
 class _NoticeBoard extends StatelessWidget {
-  const _NoticeBoard({required this.state, required this.controller});
+  const _NoticeBoard({
+    super.key,
+    required this.state,
+    required this.controller,
+  });
 
   final NoticeBoardState state;
   final NoticeBoardController controller;
@@ -121,7 +136,6 @@ class _NoticeBoard extends StatelessWidget {
     final visible = state.visibleNotices;
 
     return Column(
-      key: const Key('notice-board'),
       children: [
         Padding(
           padding: EdgeInsets.fromLTRB(spacing.lg, 0, spacing.sm, spacing.xs),

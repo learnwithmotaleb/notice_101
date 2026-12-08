@@ -32,7 +32,6 @@ class _NoticeSkeletonListState extends State<NoticeSkeletonList>
     return FadeTransition(
       opacity: _pulse,
       child: ListView.separated(
-        key: const Key('notice-skeleton'),
         physics: const NeverScrollableScrollPhysics(),
         padding: EdgeInsets.all(spacing.lg),
         itemCount: widget.count,

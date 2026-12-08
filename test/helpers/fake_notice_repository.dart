@@ -33,8 +33,12 @@ class FakeNoticeRepository implements NoticeRepository {
   /// When set, saves wait for this to complete (to test "in flight").
   Completer<void>? saveGate;
 
+  /// When set, loads wait for this to complete (to see the skeleton).
+  Completer<void>? loadGate;
+
   @override
   Future<NoticeFeed> fetchNotices({bool unreadOnly = false}) async {
+    await loadGate?.future;
     if (failLoad) throw const NoticeLoadException(offline: true);
     return NoticeFeed(
       serverTime: testServerTime,
